@@ -16,6 +16,7 @@
   ],
   "outboundRules" : [
     "k9-inntektsmelding",
+    "ung-tilbake",
     "ung-brukerdialog-api"
   ],
   "customCss": ".swagger-ui .topbar { background-color: red; } .swagger-container { background: #F9D0C4; } .swagger-ui .scheme-container { background: #F9D0C4; }",
@@ -67,6 +68,12 @@
       "url": "https://sif-abac-pdp.prod-fss-pub.nais.io",
       "scope": "api://prod-fss.k9saksbehandling.sif-abac-pdp/swagger",
       "name": "sif-abac-pdp-fss"
+    },
+    {
+      "path": "/ung/tilbake/api",
+      "url": "http://ung-tilbake.k9saksbehandling",
+      "scope": "api://prod-gcp.k9saksbehandling.ung-tilbake/swagger",
+      "name": "ung-tilbake"
     }
   ]
 }
